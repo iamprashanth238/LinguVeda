@@ -1,0 +1,7 @@
+{
+  "name": "LinguaVeda - Open Source Language Tutor",
+  "description": "A browser-based language learning app for English, Hindi, Telugu, and Sanskrit using native Web Speech APIs.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
